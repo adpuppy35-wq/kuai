@@ -17,14 +17,22 @@ var app = new Vue({
             },
             {
                 id: 2,
+                image: 'imgs/test.jpg',
+                tag: 'тесты',
+                title: 'Тест для самопроверки',
+                excerpt: 'Пройдите общий тест, чтобы проверить себя',
+                url: 'test.html'
+            },
+            {
+                id: 3,
                 image: 'imgs/article_2.jpg',
                 tag: 'лексика',
                 title: 'Салон и оборудование',
                 excerpt: 'АСО, БКО, элементы салона для размещения пассажиров и взаимодействия со смежными службами',
-                url: 'article_2.html'
+                url: 'salon.html'
             },
             {
-                id: 3,
+                id: 4,
                 image: 'imgs/article_3.jpeg',
                 tag: 'лексика',
                 title: 'Основное обслуживание',
@@ -32,7 +40,7 @@ var app = new Vue({
                 url: 'article_3.html'
             },
             {
-                id: 4,
+                id: 5,
                 image: 'imgs/article_4.jpg',
                 tag: 'разговорник',
                 title: 'В аэропорту',
@@ -40,7 +48,7 @@ var app = new Vue({
                 url: 'article_4.html'
             },
             {
-                id: 5,
+                id: 6,
                 image: 'imgs/article_5.jpg',
                 tag: 'разговоринк',
                 title: 'В отеле',
@@ -48,7 +56,7 @@ var app = new Vue({
                 url: 'article_5.html'
             },
             {
-                id: 6,
+                id: 7,
                 image: 'imgs/article_6.jpg',
                 tag: 'путеводитель',
                 title: 'Путеводитель: Пекин',
@@ -56,7 +64,7 @@ var app = new Vue({
                 url: 'article_6.html'
             },
             {
-                id: 7,
+                id: 8,
                 image: 'imgs/article_7.jpg',
                 tag: 'путеводитель',
                 title: 'Путеводитель: Шанхай',
