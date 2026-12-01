@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Салон и оборудование — kuai</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+
+<body>
+    <div id="app">
+
+        <app-header></app-header>
+
+        <div class="content-wrapper-articles">
+            <main class="main">
+
+                <!-- ОБЛОЖКА -->
+                <section class="lesson-hero">
+                    <div class="lesson-image">
+                        <img src="imgs/article_2.jpg" alt="салон и оборудование">
+                    </div>
+                    <div class="lesson-head">
+                        <h1 class="lesson-title">салон и оборудование</h1>
+                        <button type="button" class="download-btn" onclick="window.print()" title="Сохранить в PDF">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                            <span>скачать PDF</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- ТАБЛИЦА СЛОВ -->
+                <section class="words-section">
+                    <div class="words-table">
+
+                        <div class="words-row words-head">
+                            <div class="words-cell">слово</div>
+                            <div class="words-cell">перевод (китайский + пиньин)</div>
+                            <div class="words-cell">пример фразы</div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">багажная полка</div>
+                            <div class="words-cell">
+                                <div class="cn">行李架</div>
+                                <div class="py">xíngli jià</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">您可以把随身行李放在这个行李架上。</div>
+                                <div class="py">Nín kěyǐ bǎ suíshēn xíngli fàng zài zhège xíngli jià shàng.</div>
+                                <div class="ru">Вы можете разместить ручную кладь на этой багажной полке.</div>
+                            </div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">аварийно-спасательное оборудование</div>
+                            <div class="words-cell">
+                                <div class="cn">应急救生设备</div>
+                                <div class="py">yìngjí jiùshēng shèbèi</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">禁止在应急救生设备架上放置随身行李。</div>
+                                <div class="py">Jìnzhǐ zài yìngjí jiùshēng shèbèi jià shàng fàngzhì suíshēn xíngli.
+                                </div>
+                                <div class="ru">На полке с аварийно-спасательным оборудованием запрещено размещать
+                                    ручную кладь.</div>
+                            </div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">туалетная комната</div>
+                            <div class="words-cell">
+                                <div class="cn">洗手间 / 卫生间</div>
+                                <div class="py">xǐshǒujiān / wèishēngjiān</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">左侧洗手间配有婴儿护理台。</div>
+                                <div class="py">Zuǒcè xǐshǒujiān pèi yǒu yīng'ér hùlǐtái.</div>
+                                <div class="ru">Левая туалетная комната оборудована пеленальным столиком.</div>
+                            </div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">спинка кресла</div>
+                            <div class="words-cell">
+                                <div class="cn">座椅靠背</div>
+                                <div class="py">zuòyǐ kàobèi</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">请将座椅靠背调至直立位置。</div>
+                                <div class="py">Qǐng jiāng zuòyǐ kàobèi tiáo zhì zhílì wèizhì.</div>
+                                <div class="ru">Приведите спинку кресла в вертикальное положение.</div>
+                            </div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">неисправен</div>
+                            <div class="words-cell">
+                                <div class="cn">故障 / 损坏</div>
+                                <div class="py">gùzhàng / sǔnhuài</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">厨房设备固定锁故障（损坏）。</div>
+                                <div class="py">Chúfáng shèbèi gùdìngsuǒ gùzhàng (sǔnhuài).</div>
+                                <div class="ru">Фиксатор буфетно-кухонного оборудования неисправен (сломан).</div>
+                            </div>
+                        </div>
+
+                        <div class="words-row">
+                            <div class="words-cell words-word">мусорный контейнер</div>
+                            <div class="words-cell">
+                                <div class="cn">垃圾桶 / 垃圾箱</div>
+                                <div class="py">lājītǒng / lājīxiāng</div>
+                            </div>
+                            <div class="words-cell">
+                                <div class="cn">需要清理右侧的垃圾桶。</div>
+                                <div class="py">Xūyào qīnglǐ yòucè de lājītǒng.</div>
+                                <div class="ru">Нужно очистить мусорный контейнер справа.</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="phrases-section">
+                    <h2 class="section-title">полезные фразы</h2>
+
+                    <div class="phrases-list">
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">请关好行李架。</div>
+                            <div class="phrase-py">Qǐng guān hǎo xíngli jià.</div>
+                            <div class="phrase-ru">Пожалуйста, закройте багажную полку.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">请把手提行李从通道移开。</div>
+                            <div class="phrase-py">Qǐng bǎ shǒutí xíngli cóng tōngdào yí kāi.</div>
+                            <div class="phrase-ru">Пожалуйста, уберите ручную кладь с прохода.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">起飞和降落期间请勿使用洗手间。</div>
+                            <div class="phrase-py">Qǐfēi hé jiàngluò qījiān qǐng wù shǐyòng xǐshǒujiān.</div>
+                            <div class="phrase-ru">Не используйте туалет во время взлёта и посадки.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">座椅靠背无法调节。</div>
+                            <div class="phrase-py">Zuòyǐ kàobèi wúfǎ tiáojié.</div>
+                            <div class="phrase-ru">Кресло не откидывается.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">请勿在洗手间吸烟。</div>
+                            <div class="phrase-py">Qǐng wù zài xǐshǒujiān xīyān.</div>
+                            <div class="phrase-ru">Пожалуйста, не курите в туалетной комнате.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">洗手间有人。/ 洗手间无人。</div>
+                            <div class="phrase-py">Xǐshǒujiān yǒu rén. / Xǐshǒujiān wú rén.</div>
+                            <div class="phrase-ru">Туалетная комната занята. / Туалетная комната свободна.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">这个座椅故障。</div>
+                            <div class="phrase-py">Zhège zuòyǐ gùzhàng.</div>
+                            <div class="phrase-ru">Это кресло неисправно.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">行李架关不上。</div>
+                            <div class="phrase-py">Xíngli jià guān bù shàng.</div>
+                            <div class="phrase-ru">Багажная полка не закрывается.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">洗手间需要清洁。</div>
+                            <div class="phrase-py">Xǐshǒujiān xūyào qīngjié.</div>
+                            <div class="phrase-ru">Туалетную комнату нужно убрать.</div>
+                        </div>
+
+                        <div class="phrase-item">
+                            <div class="phrase-cn">请通知维修人员。</div>
+                            <div class="phrase-py">Qǐng tōngzhī wéixiū rényuán.</div>
+                            <div class="phrase-ru">Пожалуйста, сообщите техническому персоналу.</div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <app-footer></app-footer>
+
+    </div>
+
+    <script src="./js/components/app-header.js"></script>
+    <script src="./js/components/app-footer.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
