@@ -14,21 +14,17 @@
 
         <app-header></app-header>
 
-        <!-- ========== ОСНОВНОЙ КОНТЕНТ ========== -->
         <div class="content-wrapper">
             <main class="main">
-                <!-- ГЕРОЙ -->
                 <section class="hero">
                     <h1 class="main-title">kuai</h1>
                     <p class="main-subtitle">русско-китайский словарь <br> для бортпроводников</p>
 
-                    <!-- ПОИСК -->
                     <form class="search-form">
                         <input type="text" class="search-input" v-model="searchString" placeholder="Поиск по темам...">
                     </form>
                 </section>
 
-                <!-- ПОСЛЕДНИЕ СТАТЬИ -->
                 <section class="articles-section">
                     <div class="articles-grid">
                         <article v-for="article in filteredArticles" :key="article.id" class="article-card">
